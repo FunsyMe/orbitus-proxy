@@ -5,7 +5,7 @@
 
 > [!TIP]
 > Данная утилита является фороком к [flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy/).
-> Вы можете поддержать оригинального разработчика zapret: https://nowpayments.io/donation/flowseal
+> Вы можете поддержать оригинального разработчика tg-ws-proxy и zapret-discord-youtube [здесь](https://nowpayments.io/donation/flowseal)
 
 > [!CAUTION]
 > Антивирусы часто ошибочно помечают приложение как вирус из-за упаковщика.
